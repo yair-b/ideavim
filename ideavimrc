@@ -1,0 +1,17 @@
+imap jj <Esc>
+imap ; :
+nmap ; :
+map <A-r> <S-F10>
+map <C-c> "+y
+map <C-q> "+p
+nmap <C-p><C-d> iimport pandas as pd<Esc>o<Esc>
+nmap <C-n><C-p> iimport numpy as np<Esc>o<Esc>
+nmap <C-t><C-h> iimport torch as th<Esc>o<Esc>
+nmap <C-p><C-l> iimport matplotlib.pyplot as plt<Esc>o
+noremap <enter> i<CR><Esc>
+noremap <S-enter> o<Esc>
+noremap <Space> i<Space><Esc>l
+imap <insert> <Esc>o
+set ideajoin
+set idearefucturmode=keep
+set number relativenumber
